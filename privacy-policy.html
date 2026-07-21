@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — GymMate</title>
+<title>Privacy Policy — Repzy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,6 @@
     min-height: 100vh;
   }
 
-  /* Grid bg */
   body::before {
     content: '';
     position: fixed;
@@ -50,7 +49,6 @@
     padding: 0 24px 80px;
   }
 
-  /* Header */
   header {
     padding: 56px 0 48px;
     border-bottom: 1px solid var(--border);
@@ -102,7 +100,6 @@
     letter-spacing: 0.04em;
   }
 
-  /* TOC */
   .toc {
     background: var(--card);
     border: 1px solid var(--border);
@@ -155,7 +152,6 @@
 
   .toc a:hover { opacity: 1; color: var(--accent); }
 
-  /* Sections */
   section {
     margin-bottom: 48px;
     scroll-margin-top: 24px;
@@ -222,7 +218,6 @@
 
   .card p:last-child { margin-bottom: 0; }
 
-  /* Contact */
   .contact-block {
     background: var(--card);
     border: 1px solid var(--border);
@@ -254,7 +249,6 @@
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
 
-  /* Footer */
   footer {
     border-top: 1px solid var(--border);
     padding-top: 32px;
@@ -281,10 +275,10 @@
           <path d="M6 4v6M18 4v6M3 9h18M3 15h18M6 14v6M18 14v6"/>
         </svg>
       </div>
-      <span class="logo-name">GymMate</span>
+      <span class="logo-name">Repzy</span>
     </a>
     <h1>Privacy <span>Policy</span></h1>
-    <p class="meta">LAST UPDATED: MAY 8, 2026 &nbsp;·&nbsp; EFFECTIVE DATE: MAY 8, 2026</p>
+    <p class="meta">LAST UPDATED: JULY 21, 2026 &nbsp;·&nbsp; EFFECTIVE DATE: JULY 21, 2026</p>
   </header>
 
   <nav class="toc" aria-label="Table of contents">
@@ -293,9 +287,9 @@
       <li><a href="#s1">Information We Collect</a></li>
       <li><a href="#s2">How We Use Your Information</a></li>
       <li><a href="#s3">Information Sharing</a></li>
-      <li><a href="#s4">Data Storage & Security</a></li>
+      <li><a href="#s4">Data Storage &amp; Security</a></li>
       <li><a href="#s5">Phone Number Verification</a></li>
-      <li><a href="#s6">Payments</a></li>
+      <li><a href="#s6">Payments &amp; Subscriptions</a></li>
       <li><a href="#s7">Your Rights</a></li>
       <li><a href="#s8">Children's Privacy</a></li>
       <li><a href="#s9">Changes to This Policy</a></li>
@@ -304,7 +298,7 @@
   </nav>
 
   <div class="card">
-    <p>GymMate ("we", "our", "us") provides gym management software for gym owners and their members. This Privacy Policy explains how we collect, use, and protect your information when you use the GymMate mobile application.</p>
+    <p>Repzy ("we", "our", "us") provides gym management software for gym owners and their members. This Privacy Policy explains how we collect, use, and protect your information when you use the Repzy mobile application.</p>
   </div>
 
   <section id="s1">
@@ -323,19 +317,19 @@
       <li>App usage patterns and feature interactions</li>
       <li>Device information (device type, OS version)</li>
     </ul>
-    <p><strong>Health & Fitness Data (Optional):</strong> If you use workout or diet tracking features:</p>
+    <p><strong>Health &amp; Fitness Data (Optional):</strong> If you use workout or diet tracking features:</p>
     <ul>
       <li>Workout logs and exercise records</li>
       <li>Dietary information and calorie tracking data</li>
       <li>Body measurements and progress photos (if uploaded)</li>
     </ul>
-    <p><strong>Payment Information:</strong> Processed via Razorpay. We do not store full card or bank details on our servers.</p>
+    <p><strong>Payment Information:</strong> Subscription payments are processed by Google Play Billing. We do not collect or store your card, UPI, or bank details on our servers.</p>
   </section>
 
   <section id="s2">
     <h2><span class="sec-num">02</span> How We Use Your Information</h2>
     <ul>
-      <li>Provide, operate, and maintain the GymMate service</li>
+      <li>Provide, operate, and maintain the Repzy service</li>
       <li>Verify your identity via OTP and manage authentication</li>
       <li>Process payments and manage subscriptions</li>
       <li>Track gym attendance and generate reports for gym owners</li>
@@ -348,11 +342,11 @@
 
   <section id="s3">
     <h2><span class="sec-num">03</span> Information Sharing</h2>
-    <p>We share data only with trusted service providers necessary to operate GymMate:</p>
+    <p>We share data only with trusted service providers necessary to operate Repzy:</p>
     <ul>
       <li><strong>Firebase (Google)</strong> — phone number verification and authentication</li>
       <li><strong>MongoDB Atlas</strong> — secure cloud database storage</li>
-      <li><strong>Razorpay</strong> — payment processing</li>
+      <li><strong>Google Play Billing</strong> — subscription payment processing</li>
       <li><strong>Railway / Expo</strong> — hosting and app delivery infrastructure</li>
     </ul>
     <p>Between gym owners and members: gym owners can view attendance records, membership status, and activity data of members registered at their gym. Members' data is only accessible to their registered gym's owner.</p>
@@ -360,11 +354,11 @@
   </section>
 
   <section id="s4">
-    <h2><span class="sec-num">04</span> Data Storage & Security</h2>
+    <h2><span class="sec-num">04</span> Data Storage &amp; Security</h2>
     <p>Your data is stored on MongoDB Atlas servers. We implement the following security measures:</p>
     <ul>
       <li>Encrypted HTTPS connections for all data transmission</li>
-      <li>Bcrypt password hashing (12 salt rounds)</li>
+      <li>Bcrypt password hashing</li>
       <li>JWT-based authentication with rotating refresh tokens</li>
       <li>Account lockout after repeated failed login attempts</li>
       <li>Secure local storage for sensitive tokens on your device</li>
@@ -381,14 +375,14 @@
       <li>Prevent duplicate free trial abuse</li>
       <li>Enable account recovery</li>
     </ul>
-    <p>Phone numbers are processed by Firebase per <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. We store your phone number in our database linked to your account.</p>
+    <p>Phone numbers are processed by Firebase per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. We store your phone number in our database linked to your account.</p>
   </section>
 
   <section id="s6">
-    <h2><span class="sec-num">06</span> Payments</h2>
-    <p>Payments are processed by <strong>Razorpay</strong>. GymMate does not store credit card numbers, debit card details, or bank account information on its servers. Razorpay processes transactions per their <a href="https://razorpay.com/privacy/" target="_blank">Privacy Policy</a>.</p>
-    <p>We store transaction IDs, payment amounts, and subscription status to manage your account. Wallet credits and referral earnings are stored in our database.</p>
-    <p>Wallet withdrawals are subject to a 12% deduction (2% payment gateway fee + 10% TDS as per Indian tax law).</p>
+    <h2><span class="sec-num">06</span> Payments &amp; Subscriptions</h2>
+    <p>Subscriptions are sold and processed through <strong>Google Play Billing</strong>. Repzy does not collect or store your card, UPI, or bank account details — all payment information is handled by Google Play under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <p>To manage your subscription and access, we store your subscription status, product ID, purchase token, and transaction identifiers returned by Google Play.</p>
+    <p>Subscriptions renew automatically until cancelled. You can manage or cancel a subscription anytime through your Google Play account. Refunds are handled per Google Play's refund policy.</p>
   </section>
 
   <section id="s7">
@@ -409,18 +403,18 @@
 
   <section id="s8">
     <h2><span class="sec-num">08</span> Children's Privacy</h2>
-    <p>GymMate is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us immediately and we will delete such data.</p>
+    <p>Repzy is not directed at children under the age of 18. We do not knowingly collect personal information from children under 18. If you believe a child under 18 has provided us with personal information, please contact us immediately and we will delete such data.</p>
   </section>
 
   <section id="s9">
     <h2><span class="sec-num">09</span> Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via:</p>
     <ul>
-      <li>A notification in the GymMate app</li>
+      <li>A notification in the Repzy app</li>
       <li>Email to your registered address</li>
       <li>Updated "Last Updated" date at the top of this page</li>
     </ul>
-    <p>Continued use of GymMate after changes constitutes your acceptance of the updated policy.</p>
+    <p>Continued use of Repzy after changes constitutes your acceptance of the updated policy.</p>
   </section>
 
   <section id="s10">
@@ -429,11 +423,11 @@
     <div class="contact-block">
       <div class="contact-row">
         <span class="contact-label">App</span>
-        <span class="contact-value">GymMate - Gym Manager</span>
+        <span class="contact-value">Repzy — Gym Manager</span>
       </div>
       <div class="contact-row">
         <span class="contact-label">Email</span>
-        <span class="contact-value"><a href="mailto:ayushkishore542@gmail.com">ayushkishore542@gmail.com</a></span>
+        <span class="contact-value"><a href="mailto:support@repzy.in">support@repzy.in</a></span>
       </div>
       <div class="contact-row">
         <span class="contact-label">Developer</span>
@@ -447,8 +441,8 @@
   </section>
 
   <footer>
-    <p>© 2026 <strong>GymMate</strong>. All rights reserved.</p>
-    <p style="margin-top:8px">This policy is effective as of May 8, 2026.</p>
+    <p>© 2026 <strong>Repzy</strong>. All rights reserved.</p>
+    <p style="margin-top:8px">This policy is effective as of July 21, 2026.</p>
   </footer>
 
 </div>
