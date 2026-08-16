@@ -1,450 +1,431 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Repzy</title>
+<meta name="description" content="How Repzy collects, uses, stores and deletes personal data, under India's Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Privacy Policy — Repzy">
+<meta property="og:description" content="What data Repzy handles, why, who it is shared with, how long it is kept, and how to delete it.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #0a0a0a;
-    --card: #111118;
-    --card2: #1a1a2e;
-    --accent: #cafd00;
-    --accent-dim: rgba(202,253,0,0.12);
-    --text: #e8e8f0;
-    --muted: #666680;
-    --border: rgba(202,253,0,0.15);
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.75;
-    min-height: 100vh;
-  }
-
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(202,253,0,0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(202,253,0,0.03) 1px, transparent 1px);
-    background-size: 48px 48px;
-    pointer-events: none;
-    z-index: 0;
-  }
-
-  .wrap {
-    position: relative;
-    z-index: 1;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 24px 80px;
-  }
-
-  header {
-    padding: 56px 0 48px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 48px;
-  }
-
-  .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 28px;
-    text-decoration: none;
-  }
-
-  .logo-icon {
-    width: 36px;
-    height: 36px;
-    background: var(--accent);
-    border-radius: 8px;
-    display: grid;
-    place-items: center;
-  }
-
-  .logo-icon svg { width: 20px; height: 20px; }
-
-  .logo-name {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: 1.25rem;
-    color: #fff;
-    letter-spacing: -0.02em;
-  }
-
-  h1 {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: clamp(2rem, 5vw, 3rem);
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-    color: #fff;
-    margin-bottom: 16px;
-  }
-
-  h1 span { color: var(--accent); }
-
-  .meta {
-    font-size: 0.85rem;
-    color: var(--muted);
-    letter-spacing: 0.04em;
-  }
-
-  .toc {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 24px 28px;
-    margin-bottom: 48px;
-  }
-
-  .toc-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    color: var(--accent);
-    text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-
-  .toc ol {
-    list-style: none;
-    counter-reset: toc;
-    display: grid;
-    gap: 8px;
-  }
-
-  .toc li {
-    counter-increment: toc;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 0.9rem;
-  }
-
-  .toc li::before {
-    content: counter(toc, decimal-leading-zero);
-    font-family: 'Syne', sans-serif;
-    font-size: 0.7rem;
-    font-weight: 700;
-    color: var(--accent);
-    opacity: 0.6;
-    min-width: 24px;
-  }
-
-  .toc a {
-    color: var(--text);
-    text-decoration: none;
-    opacity: 0.75;
-    transition: opacity 0.2s, color 0.2s;
-  }
-
-  .toc a:hover { opacity: 1; color: var(--accent); }
-
-  section {
-    margin-bottom: 48px;
-    scroll-margin-top: 24px;
-  }
-
-  h2 {
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    font-size: 1.3rem;
-    letter-spacing: -0.02em;
-    color: #fff;
-    margin-bottom: 16px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .sec-num {
-    font-size: 0.7rem;
-    background: var(--accent-dim);
-    color: var(--accent);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 2px 7px;
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-  }
-
-  p { color: rgba(232,232,240,0.8); margin-bottom: 14px; font-size: 0.95rem; }
-
-  ul, ol {
-    padding-left: 0;
-    list-style: none;
-    display: grid;
-    gap: 8px;
-    margin-bottom: 14px;
-  }
-
-  li {
-    font-size: 0.95rem;
-    color: rgba(232,232,240,0.8);
-    padding-left: 20px;
-    position: relative;
-  }
-
-  li::before {
-    content: '›';
-    position: absolute;
-    left: 0;
-    color: var(--accent);
-    font-weight: 700;
-  }
-
-  strong { color: #fff; font-weight: 500; }
-
-  .card {
-    background: var(--card2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 20px 24px;
-    margin: 20px 0;
-  }
-
-  .card p:last-child { margin-bottom: 0; }
-
-  .contact-block {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 28px;
-    display: grid;
-    gap: 12px;
-  }
-
-  .contact-row {
-    display: flex;
-    gap: 12px;
-    font-size: 0.9rem;
-    align-items: baseline;
-  }
-
-  .contact-label {
-    font-family: 'Syne', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    min-width: 80px;
-  }
-
-  .contact-value { color: var(--text); }
-
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  footer {
-    border-top: 1px solid var(--border);
-    padding-top: 32px;
-    text-align: center;
-    font-size: 0.8rem;
-    color: var(--muted);
-  }
-
-  footer strong { color: var(--text); }
-
-  @media (max-width: 600px) {
-    .toc ol { gap: 10px; }
-    .contact-row { flex-direction: column; gap: 2px; }
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="legal.css">
 </head>
 <body>
-<div class="wrap">
 
-  <header>
-    <a class="logo" href="#">
-      <div class="logo-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round">
-          <path d="M6 4v6M18 4v6M3 9h18M3 15h18M6 14v6M18 14v6"/>
-        </svg>
-      </div>
-      <span class="logo-name">Repzy</span>
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="/">
+      <svg class="brand__mark" width="26" height="26" viewBox="0 0 40 40" role="img" aria-label="Repzy">
+        <rect width="40" height="40" rx="11" fill="#F54C00"/>
+        <path d="M22.6 9 15.2 21.2h4.4L17.4 31l7.8-12.6h-4.6z" fill="#fff"/>
+      </svg>
+      <span class="brand__name">Repzy</span>
     </a>
-    <h1>Privacy <span>Policy</span></h1>
-    <p class="meta">LAST UPDATED: JULY 21, 2026 &nbsp;·&nbsp; EFFECTIVE DATE: JULY 21, 2026</p>
-  </header>
+    <span class="topbar__spacer"></span>
+    <a class="topbar__link" href="terms.html">Terms</a>
+  </div>
+</header>
 
-  <nav class="toc" aria-label="Table of contents">
-    <div class="toc-title">Contents</div>
+<div class="hero">
+  <div class="hero__in">
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy <em>Policy</em></h1>
+    <p class="hero__sub">This policy explains what personal data Repzy handles, why we handle it, who else has access to it, how long we keep it, and how you have it deleted. It is written to meet the Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025, and Google Play's User Data policy.</p>
+    <span class="stamp"><span class="dot"></span> Last updated <b><span>16 August 2026</span></b> · Version 2.0</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <nav class="toc" aria-label="Sections">
+    <p class="toc__title">On this page</p>
     <ol>
-      <li><a href="#s1">Information We Collect</a></li>
-      <li><a href="#s2">How We Use Your Information</a></li>
-      <li><a href="#s3">Information Sharing</a></li>
-      <li><a href="#s4">Data Storage &amp; Security</a></li>
-      <li><a href="#s5">Phone Number Verification</a></li>
-      <li><a href="#s6">Payments &amp; Subscriptions</a></li>
-      <li><a href="#s7">Your Rights</a></li>
-      <li><a href="#s8">Children's Privacy</a></li>
-      <li><a href="#s9">Changes to This Policy</a></li>
-      <li><a href="#s10">Contact Us</a></li>
+      <li><a href="#scope">Who this covers</a></li>
+      <li><a href="#roles">Who is responsible for what</a></li>
+      <li><a href="#data">Data we handle</a></li>
+      <li><a href="#why">Why we handle it</a></li>
+      <li><a href="#consent">Consent and withdrawal</a></li>
+      <li><a href="#sharing">Who we share it with</a></li>
+      <li><a href="#transfers">Where data is stored</a></li>
+      <li><a href="#retention">How long we keep it</a></li>
+      <li><a href="#delete">Delete your account</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#members">If you are a gym member</a></li>
+      <li><a href="#children">Under 18</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#breach">Data breaches</a></li>
+      <li><a href="#website">Website and cookies</a></li>
+      <li><a href="#changes">Changes</a></li>
+      <li><a href="#contact">Contact and grievances</a></li>
     </ol>
   </nav>
 
-  <div class="card">
-    <p>Repzy ("we", "our", "us") provides gym management software for gym owners and their members. This Privacy Policy explains how we collect, use, and protect your information when you use the Repzy mobile application.</p>
+  <details class="toc-mobile">
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#scope">Who this covers</a></li>
+      <li><a href="#roles">Who is responsible for what</a></li>
+      <li><a href="#data">Data we handle</a></li>
+      <li><a href="#why">Why we handle it</a></li>
+      <li><a href="#consent">Consent and withdrawal</a></li>
+      <li><a href="#sharing">Who we share it with</a></li>
+      <li><a href="#transfers">Where data is stored</a></li>
+      <li><a href="#retention">How long we keep it</a></li>
+      <li><a href="#delete">Delete your account</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#members">If you are a gym member</a></li>
+      <li><a href="#children">Under 18</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#breach">Data breaches</a></li>
+      <li><a href="#website">Website and cookies</a></li>
+      <li><a href="#changes">Changes</a></li>
+      <li><a href="#contact">Contact and grievances</a></li>
+    </ol>
+  </details>
+
+  <article class="doc">
+
+    <div class="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>We do not sell personal data, and we do not run advertising inside Repzy.</li>
+        <li>A gym owner's account data is handled by us as a <strong>Data Fiduciary</strong>. Member records that a gym enters are handled by us as a <strong>Data Processor</strong> for that gym — the gym decides what goes in and what comes out.</li>
+        <li>We never see or store card, UPI or netbanking credentials. Subscription payments run through Google Play.</li>
+        <li>You can delete your account and its data from inside the app, or by writing to us. Deletion means deletion, not deactivation.</li>
+        <li>Fitness and diet entries are treated as sensitive. They are never used for advertising or profiling.</li>
+      </ul>
+      <p style="margin-top:18px;margin-bottom:0;font-size:14.5px;color:#3d2007;">This summary is for orientation only. The numbered sections below are the operative policy.</p>
+    </div>
+
+    <section id="scope">
+      <h2><span class="num">01</span>Who this policy covers</h2>
+      <p>This Privacy Policy is issued by <span>Repzy</span>, <span>a sole proprietorship of Ayush Kishore, registered under the Udyam scheme</span> registered at <span>Mahavir Asthan, Chowk Shikarpur, Patna City, Patna, Bihar 800009, India</span> ("Repzy", "we", "us"). It applies to:</p>
+      <ul>
+        <li>the Repzy Android application published on Google Play;</li>
+        <li>the website at repzy.in and our internal administrative tools;</li>
+        <li>support we provide over email, phone or WhatsApp.</li>
+      </ul>
+      <p>It applies to two different kinds of people, and the difference matters throughout this document:</p>
+      <ul>
+        <li><strong>Gym operators</strong> — owners and their staff, who register with us and run a gym on Repzy.</li>
+        <li><strong>Gym members</strong> — the people whose records a gym operator keeps in Repzy, whether or not they log in themselves.</li>
+      </ul>
+      <p>Where this policy says "you" without qualification, it means whichever of the two is reading it.</p>
+    </section>
+
+    <section id="roles">
+      <h2><span class="num">02</span>Who is responsible for what</h2>
+      <p>Under the Digital Personal Data Protection Act, 2023 ("DPDP Act"), the party that decides the purpose and means of processing is the <strong>Data Fiduciary</strong>. The party that processes on its behalf is the <strong>Data Processor</strong>. Repzy occupies both roles, in different places.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Data</th><th>Data Fiduciary</th><th>Repzy's role</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gym operator's own account: name, phone, email, gym name and address, login credentials, subscription status, support history</td>
+              <td>Repzy</td>
+              <td>Data Fiduciary. We decide why this is collected and we answer to you directly for it.</td>
+            </tr>
+            <tr>
+              <td>Member records created by a gym: member name, contact details, plan, fees, attendance, photographs, fitness and diet entries</td>
+              <td>The gym operator</td>
+              <td>Data Processor. We store and process it under the gym's instructions and do not use it for our own purposes.</td>
+            </tr>
+            <tr>
+              <td>Technical and diagnostic data: device model, operating system, app version, crash reports, security logs</td>
+              <td>Repzy</td>
+              <td>Data Fiduciary. Used to keep the service working and secure.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <span class="callout__label">What this means in practice</span>
+        <p>If you are a gym member and you want your record corrected or erased, your gym is the first place to ask, because the gym controls that record. We will help the gym act on your request, and we will act directly if the gym does not — see <a href="#members">section 11</a>.</p>
+      </div>
+    </section>
+
+    <section id="data">
+      <h2><span class="num">03</span>Data we handle</h2>
+      <p>We collect only what the product needs to work. We do not buy personal data from third parties and we do not enrich your records from outside sources.</p>
+
+      <h3>3.1 Given to us by a gym operator</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Category</th><th>Examples</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td>Identity and contact</td><td>Name, mobile number, email address, gym name, gym address</td><td>You, at registration</td></tr>
+            <tr><td>Account and access</td><td>Login ID, password stored as a one-way hash, staff accounts you create, roles and permissions</td><td>You, in the app</td></tr>
+            <tr><td>Member records</td><td>Member name, mobile number, address, member ID, joining date, plan, plan expiry, membership status, member photograph if you upload one</td><td>Entered by you or your staff</td></tr>
+            <tr><td>Operational records</td><td>Attendance, fee receipts, dues, expenses, notes you add</td><td>Entered by you or your staff</td></tr>
+            <tr><td>Fitness and diet entries</td><td>Food logged against a meal, calorie totals, and any body measurement fields you choose to record</td><td>Entered by you, your staff, or the member</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3.2 Collected automatically</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Category</th><th>Examples</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>Device and app</td><td>Device model, Android version, app version, language, time zone, coarse network type</td><td>Compatibility, delivering the right update</td></tr>
+            <tr><td>Diagnostics</td><td>Crash reports and error traces, including the screen where a failure occurred and an internal account identifier</td><td>Fixing faults</td></tr>
+            <tr><td>Security logs</td><td>IP address, timestamps, login attempts, administrative actions</td><td>Detecting misuse, meeting Rule 6 of the DPDP Rules, 2025</td></tr>
+            <tr><td>Push token</td><td>The notification token issued to your device by Google or Expo</td><td>Sending you app notifications</td></tr>
+            <tr><td>Purchase state</td><td>Google Play purchase token, order identifier, product identifier, subscription start, renewal and expiry</td><td>Turning paid features on and off</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3.3 What we do not collect</h3>
+      <ul>
+        <li><strong>No payment credentials.</strong> Card numbers, UPI IDs, CVVs and netbanking passwords never reach our servers. Google Play processes subscription payments and returns only the purchase state listed above.</li>
+        <li><strong>No advertising identifiers.</strong> Repzy contains no advertising SDK and does not use the Android Advertising ID.</li>
+        <li><strong>No background location tracking.</strong> Repzy does not track your position when the app is closed.</li>
+        <li><strong>No selling or renting of data</strong>, ever, to anyone, in any form, including in aggregate.</li>
+      </ul>
+      <div class="callout">
+        <span class="callout__label">Permissions</span>
+        <p>The app asks for device permissions only at the moment the corresponding feature is used — for example, camera or gallery access when you attach a member photograph, and notification permission when you enable reminders. Declining a permission disables only that feature; the rest of the app continues to work. The current permission list for the installed version is shown on the Repzy listing on Google Play under <em>App permissions</em>.</p>
+      </div>
+    </section>
+
+    <section id="why">
+      <h2><span class="num">04</span>Why we handle it, and on what legal footing</h2>
+      <p>Section 4 of the DPDP Act permits processing of personal data only for a lawful purpose, and only either with consent or for a "certain legitimate use" under section 7. Our purposes and their footing:</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Purpose</th><th>Footing</th></tr></thead>
+          <tbody>
+            <tr><td>Creating and running your account, and providing the features you asked for</td><td>Consent given at registration, and performance of our contract with you</td></tr>
+            <tr><td>Storing and displaying member records on your behalf</td><td>Processing on documented instructions of the gym, which is the Data Fiduciary for those records</td></tr>
+            <tr><td>Billing, subscription state, invoices and tax records</td><td>Legal obligation and contract</td></tr>
+            <tr><td>Service notifications — expiry reminders, receipts, security alerts</td><td>Consent, and legitimate use for the purpose for which you voluntarily provided the data</td></tr>
+            <tr><td>Fixing crashes, preventing abuse, protecting accounts</td><td>Legitimate use under section 7, and our obligation to maintain reasonable security safeguards</td></tr>
+            <tr><td>Responding to a lawful order of a court or a competent authority</td><td>Compliance with law</td></tr>
+            <tr><td>Product announcements and marketing messages</td><td>Separate, optional consent that you can withdraw without losing access to the product</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We do not use member records, fitness entries or diet entries for advertising, for profiling, or for training any model. If we ever want to use data for a genuinely new purpose, we will ask for fresh consent first.</p>
+    </section>
+
+    <section id="consent">
+      <h2><span class="num">05</span>Consent, notice and withdrawal</h2>
+      <p>Where we rely on consent, that consent is free, specific, informed, unconditional and unambiguous, given by a clear affirmative action, and limited to the data necessary for the stated purpose — the standard set by section 6 of the DPDP Act.</p>
+      <p>You may withdraw consent at any time, and withdrawing it must be as easy as giving it. Write to <span>support@repzy.in</span> or use the controls in the app. Withdrawal is not retrospective: processing done before withdrawal remains lawful. Where the withdrawn consent covers data we need to run the service, withdrawal will end your ability to use that part of the service, and we will tell you plainly before it takes effect.</p>
+      <p>On request, we will provide this notice in English or in any language listed in the Eighth Schedule to the Constitution of India.</p>
+    </section>
+
+    <section id="sharing">
+      <h2><span class="num">06</span>Who we share it with</h2>
+      <p>We share personal data only with the service providers listed below, each engaged under a contract that limits them to processing on our instructions and requires them to protect the data. This list is complete as of the date at the top of this page.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Provider</th><th>What it does for Repzy</th><th>Data it can see</th></tr></thead>
+          <tbody>
+            <tr><td>MongoDB Atlas (MongoDB, Inc.)</td><td>Managed database hosting</td><td>All application data, encrypted at rest</td></tr>
+            <tr><td>Railway Corp.</td><td>Backend application hosting</td><td>Application data in transit and in memory during processing</td></tr>
+            <tr><td>Hostinger International Ltd.</td><td>Website and admin panel hosting</td><td>Website request logs</td></tr>
+            <tr><td>Google LLC — Google Play Billing</td><td>Subscription purchase, renewal and cancellation</td><td>Purchase token, order ID, subscription state. Your payment instrument stays with Google.</td></tr>
+            <tr><td>Google LLC — Firebase Cloud Messaging, and Expo (650 Industries, Inc.)</td><td>Delivering push notifications and over-the-air app updates</td><td>Push token, device and app version metadata</td></tr>
+            <tr><td>Functional Software, Inc. d/b/a Sentry</td><td>Crash and error reporting</td><td>Device model, OS, app version, stack traces, internal account identifier</td></tr>
+            <tr><td>WhatsApp (Meta Platforms)</td><td>Support conversations, only if you choose to message us there</td><td>Your WhatsApp number and the content of your messages, governed by WhatsApp's own policy</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Beyond that list, we disclose personal data only:</p>
+      <ul>
+        <li>to a court, regulator, law enforcement agency or other authority, when compelled by law, and after satisfying ourselves that the demand is lawful and proportionate;</li>
+        <li>to our professional advisers, under a duty of confidentiality, where necessary for legal or accounting purposes;</li>
+        <li>to an acquirer, in a merger, acquisition or transfer of business — in which case we will give you notice before your data becomes subject to a different privacy policy, and this policy will continue to apply until then.</li>
+      </ul>
+    </section>
+
+    <section id="transfers">
+      <h2><span class="num">07</span>Where data is stored, and transfers outside India</h2>
+      <p>Repzy's backend runs on Railway in the <strong>US West (California, USA)</strong> region, and the database is hosted on managed MongoDB Atlas infrastructure. Crash reporting, push notification delivery and payment processing are also handled by providers that operate outside India. <strong>Your data is therefore stored and processed outside India.</strong></p>
+      <p>Section 16 of the DPDP Act permits transfers outside India except to territories that the Central Government restricts by notification, and Rule 15 of the DPDP Rules, 2025 governs the conditions. We monitor those notifications and will change providers or regions if a provider's location becomes restricted. Wherever data goes, our contractual and security obligations under this policy follow it.</p>
+    </section>
+
+    <section id="retention">
+      <h2><span class="num">08</span>How long we keep it</h2>
+      <p>We keep personal data only as long as the purpose it was collected for still exists, or as long as a law requires — whichever is longer. Concretely:</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Data</th><th>Kept for</th></tr></thead>
+          <tbody>
+            <tr><td>Gym operator account and member records</td><td>While the account is active. Erased on deletion, per section 9.</td></tr>
+            <tr><td>Records after a deletion request</td><td>Removed from live systems within 30 days; purged from encrypted backups within 90 days.</td></tr>
+            <tr><td>Financial and tax records — invoices, subscription payments, GST records</td><td>As long as Indian tax and company law requires us to retain books of account, currently up to eight financial years.</td></tr>
+            <tr><td>Security and access logs</td><td>One year, the minimum period under Rule 6 of the DPDP Rules, 2025.</td></tr>
+            <tr><td>Crash and error reports</td><td><span>90</span> days, after which Sentry deletes them automatically.</td></tr>
+            <tr><td>Support correspondence</td><td>Three years from the last message, so we can evidence what was asked and answered.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Where Rule 8 of the DPDP Rules, 2025 requires it, we will give you at least 48 hours' notice before erasing data on account of inactivity, so that you have a chance to log in and keep the account alive.</p>
+    </section>
+
+    <section id="delete">
+      <h2><span class="num">09</span>Deleting your account and your data</h2>
+      <p>You can delete your Repzy account and the data in it. Deletion is real deletion. Deactivating, disabling or freezing an account is not deletion, and we do not treat it as such.</p>
+      <h3>How to delete</h3>
+      <ul>
+        <li><strong>In the app:</strong> Profile → Settings → Delete account. Confirm when prompted.</li>
+        <li><strong>On the web:</strong> use the request form at <a href="delete-account.html">repzy.in/delete-account.html</a>.</li>
+        <li><strong>By email:</strong> write to <span>support@repzy.in</span> from the email address or with the mobile number registered on the account.</li>
+      </ul>
+      <h3>What happens next</h3>
+      <ul>
+        <li>We verify that the request comes from the account holder. We may ask you to confirm a one-time code sent to the registered number or email. We do not ask for identity documents for a routine deletion.</li>
+        <li>Deleting a gym operator account deletes the gym's member records, attendance, fee history, expense entries and fitness entries stored under that gym. This cannot be undone, so export what you need first.</li>
+        <li>Live systems are cleared within 30 days of verification. Encrypted backups roll off within 90 days.</li>
+        <li>We retain only what law requires — chiefly invoices and payment records for the statutory period — plus the minimum needed to prevent fraud and abuse. Retained records are locked down and are not used for any other purpose.</li>
+      </ul>
+      <div class="callout">
+        <span class="callout__label">Before you delete</span>
+        <p>A Repzy subscription bought through Google Play is not cancelled by deleting your account. Cancel it in the Play Store under <em>Payments and subscriptions → Subscriptions</em>, or it will keep renewing. See <a href="terms.html#refunds">section 7 of the Terms</a>.</p>
+      </div>
+      <p style="margin-top:22px;"><a class="btn" href="delete-account.html">Request deletion</a></p>
+    </section>
+
+    <section id="rights">
+      <h2><span class="num">10</span>Your rights</h2>
+      <p>Under Chapter III of the DPDP Act you have the following rights, and we do not charge for exercising any of them:</p>
+      <ul>
+        <li><strong>Access</strong> — a summary of the personal data we process about you, what we do with it, and the identities of the other Data Fiduciaries and Processors it has been shared with.</li>
+        <li><strong>Correction, completion and updating</strong> — of data that is inaccurate, incomplete or out of date.</li>
+        <li><strong>Erasure</strong> — of data we no longer need for the purpose it was collected for, unless retention is required by law.</li>
+        <li><strong>Grievance redressal</strong> — a readily available means of raising a complaint with us, before you approach the Data Protection Board.</li>
+        <li><strong>Nomination</strong> — you may nominate another individual to exercise these rights on your behalf in the event of your death or incapacity. Write to us to record a nomination.</li>
+      </ul>
+      <h3>How to exercise them</h3>
+      <p>Email <span>support@repzy.in</span> from your registered address, or write to the grievance officer in <a href="#contact">section 17</a>. Tell us what you want and give us enough detail to find your account. Our commitments:</p>
+      <ul>
+        <li>acknowledgement within 48 hours;</li>
+        <li>resolution within 30 days in the ordinary course, and in no case later than 90 days;</li>
+        <li>if we refuse, a written reason, and the route to escalate.</li>
+      </ul>
+      <p>You also have duties under section 15 of the DPDP Act — most relevantly, not to impersonate another person when exercising a right, and not to file a false or frivolous complaint.</p>
+      <p>If you are not satisfied with our response, you may complain to the <strong>Data Protection Board of India</strong>, which is constituted and accepting complaints.</p>
+    </section>
+
+    <section id="members">
+      <h2><span class="num">11</span>If you are a gym member</h2>
+      <p>Your gym decided to keep your record in Repzy. That makes your gym the Data Fiduciary for it and Repzy the Processor. In plain terms: the gym chose what to record about you, and the gym is accountable for having your consent.</p>
+      <ul>
+        <li><strong>Ask your gym first</strong> for access, correction or erasure of your record. They can do all three from inside the app.</li>
+        <li><strong>If your gym does not respond</strong> within a reasonable period, write to us at <span>support@repzy.in</span>. We will contact the gym, and if the request remains unanswered we will act on it ourselves.</li>
+        <li><strong>Fee and attendance records</strong> may be retained by your gym for its own accounting and legal reasons even after you leave. That decision is the gym's, not ours.</li>
+        <li><strong>Your fitness and diet entries</strong> are visible to your gym's owner and to the staff the owner has authorised. They are not visible to other members.</li>
+        <li><strong>If you have a member login</strong>, you may delete your own login and the data attached to it — see section 9. Deleting your login does not delete the gym's own commercial records of your membership.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2><span class="num">12</span>Members and users under 18</h2>
+      <p>The DPDP Act treats every individual below 18 as a child, which is a wider net than most foreign privacy laws. Section 9 of the Act and Rule 10 of the DPDP Rules, 2025 require verifiable consent from a parent or lawful guardian before a child's personal data is processed, and prohibit tracking, behavioural monitoring and targeted advertising directed at children.</p>
+      <ul>
+        <li><strong>Repzy accounts are for adults.</strong> A gym operator or staff account may only be created by a person aged 18 or over.</li>
+        <li><strong>Gyms very often have members under 18.</strong> Where a gym records such a member in Repzy, the gym is the Data Fiduciary and is responsible for obtaining and holding verifiable consent from the member's parent or guardian, in a form that can be produced if questioned. The Terms make this a contractual obligation of the gym.</li>
+        <li><strong>We do not profile children, do not run behavioural analytics on them, and show no advertising to anyone.</strong> Repzy carries no advertising at all.</li>
+        <li><strong>If a parent or guardian tells us</strong> that a child's data is in Repzy without their verifiable consent, write to <span>support@repzy.in</span>. We will notify the gym and, if valid consent cannot be shown, erase the record.</li>
+      </ul>
+      <p>The same protections apply to an individual with a disability who has a lawful guardian.</p>
+    </section>
+
+    <section id="security">
+      <h2><span class="num">13</span>Security</h2>
+      <p>Section 8(5) of the DPDP Act requires reasonable security safeguards, and Rule 6 sets out what they look like. The measures we maintain:</p>
+      <ul>
+        <li>traffic between the app and our servers is encrypted in transit with TLS;</li>
+        <li>the database is encrypted at rest by our hosting provider;</li>
+        <li>passwords are stored only as one-way hashes, never in a readable form;</li>
+        <li>access to production systems is limited to named individuals, protected by separate credentials, and reviewed after any personnel change;</li>
+        <li>credentials are rotated on a schedule and immediately on any suspicion of exposure;</li>
+        <li>logs of access and administrative action are retained for one year to allow detection and investigation;</li>
+        <li>member data is separated by gym, so one gym cannot read another's records;</li>
+        <li>our processors are bound by contract to equivalent safeguards.</li>
+      </ul>
+      <p>No system is perfectly secure, and we do not claim otherwise. What we do claim is that we treat a breach as an emergency and that the measures above are actually in place, not aspirational.</p>
+      <p>If you believe you have found a vulnerability, report it to <span>support@repzy.in</span>. We will not pursue action against anyone who reports a genuine issue in good faith, does not access more data than necessary to demonstrate it, and gives us a reasonable opportunity to fix it before disclosure.</p>
+    </section>
+
+    <section id="breach">
+      <h2><span class="num">14</span>If there is a data breach</h2>
+      <p>Rule 7 of the DPDP Rules, 2025 sets the drill, and we follow it:</p>
+      <ul>
+        <li>every affected person is informed without delay, in plain language, describing the nature and extent of the breach, when it happened, its likely consequences, what we have done about it, and what they should do;</li>
+        <li>the Data Protection Board of India is informed without delay, with fuller particulars — including the events leading up to the breach, mitigation measures and remedial action — provided within 72 hours;</li>
+        <li>if the breach touches member records, we inform the affected gym so that it can meet its own obligations to its members.</li>
+      </ul>
+      <p>We will not delay notification to protect our reputation.</p>
+    </section>
+
+    <section id="website">
+      <h2><span class="num">15</span>Website, cookies and links</h2>
+      <p>repzy.in uses only cookies and local storage that are strictly necessary to serve the site and keep an administrative session logged in. <span>We do not use Google Analytics, any other third-party analytics service, or any advertising cookie on repzy.in. The usage figures we see internally are generated from your app activity described in section 3, not from website tracking.</span> If we later add analytics or any cookie that is not strictly necessary, we will ask for your consent first and update this policy.</p>
+      <p>The site links out to Google Play, and offers a WhatsApp contact button. Once you follow such a link you are on someone else's service, under their privacy policy, and we have no control over what they collect.</p>
+    </section>
+
+    <section id="changes">
+      <h2><span class="num">16</span>Changes to this policy</h2>
+      <p>We update this policy when the product or the law changes. The version and date at the top always reflect the current text. For any change that materially affects your rights or expands what we do with your data, we will give notice in the app or by email at least 15 days before it takes effect, and where the law requires consent for the new processing, we will ask for it rather than assume it.</p>
+      <p>Superseded versions are kept and can be requested at <span>support@repzy.in</span>.</p>
+    </section>
+
+    <section id="contact">
+      <h2><span class="num">17</span>Contact and grievances</h2>
+      <p>Rule 9 of the DPDP Rules, 2025 requires us to publish the contact details of the person who answers questions about the processing of your personal data. That person is:</p>
+      <div class="card">
+        <p><strong>Grievance Officer and Data Protection contact</strong></p>
+        <p>Name: <span>Ayush Kishore</span><br>
+        Designation: <span>Proprietor and Grievance Officer</span><br>
+        Email: <span>support@repzy.in</span><br>
+        Phone: <span>+91 73600 99598</span><br>
+        Postal address: <span>Mahavir Asthan, Chowk Shikarpur, Patna City, Patna, Bihar 800009, India</span></p>
+        <p style="margin-bottom:0;">We acknowledge every complaint within 48 hours and aim to resolve it within 30 days.</p>
+      </div>
+      <p>For anything that is not a grievance — a question, a correction, a request for this notice in another language — write to <span>support@repzy.in</span>.</p>
+      <p>If we have not resolved your complaint to your satisfaction, you may approach the Data Protection Board of India under section 13(3) of the DPDP Act.</p>
+
+      <p class="updated-note">This policy takes effect on <span>16 August 2026</span> and replaces all earlier versions. It should be read with the <a href="terms.html">Terms and Conditions</a>.</p>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">
+  <div class="footer__in">
+    <div>
+      <h4>Repzy</h4>
+      <p>Gym management, from your phone.</p>
+      <p><a href="/">repzy.in</a></p>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <p><a href="terms.html">Terms and Conditions</a></p>
+      <p><a href="privacy-policy.html">Privacy Policy</a></p>
+      <p><a href="delete-account.html">Delete your data</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="mailto:support@repzy.in"><span>support@repzy.in</span></a></p>
+      <p><span>+91 73600 99598</span></p>
+    </div>
   </div>
+  <div class="footer__bottom">
+    <span>© <span>2026</span> <span>Repzy</span></span>
+    <span>Made in India</span>
+  </div>
+</footer>
 
-  <section id="s1">
-    <h2><span class="sec-num">01</span> Information We Collect</h2>
-    <p><strong>Account Information:</strong> When you register, we collect:</p>
-    <ul>
-      <li>Login ID (username), email address, and password</li>
-      <li>Phone number (for OTP verification)</li>
-      <li>Gym name and basic gym details (for gym owners)</li>
-      <li>Name and membership details (for gym members)</li>
-    </ul>
-    <p><strong>Usage Data:</strong> We automatically collect:</p>
-    <ul>
-      <li>Attendance check-in and check-out timestamps</li>
-      <li>QR code scan activity</li>
-      <li>App usage patterns and feature interactions</li>
-      <li>Device information (device type, OS version)</li>
-    </ul>
-    <p><strong>Health &amp; Fitness Data (Optional):</strong> If you use workout or diet tracking features:</p>
-    <ul>
-      <li>Workout logs and exercise records</li>
-      <li>Dietary information and calorie tracking data</li>
-      <li>Body measurements and progress photos (if uploaded)</li>
-    </ul>
-    <p><strong>Payment Information:</strong> Subscription payments are processed by Google Play Billing. We do not collect or store your card, UPI, or bank details on our servers.</p>
-  </section>
-
-  <section id="s2">
-    <h2><span class="sec-num">02</span> How We Use Your Information</h2>
-    <ul>
-      <li>Provide, operate, and maintain the Repzy service</li>
-      <li>Verify your identity via OTP and manage authentication</li>
-      <li>Process payments and manage subscriptions</li>
-      <li>Track gym attendance and generate reports for gym owners</li>
-      <li>Send important service notifications and alerts</li>
-      <li>Improve the app through analytics and crash reporting</li>
-      <li>Enforce our Terms of Service and prevent fraud</li>
-    </ul>
-    <p>We do <strong>not</strong> sell your personal data to third parties for advertising purposes.</p>
-  </section>
-
-  <section id="s3">
-    <h2><span class="sec-num">03</span> Information Sharing</h2>
-    <p>We share data only with trusted service providers necessary to operate Repzy:</p>
-    <ul>
-      <li><strong>Firebase (Google)</strong> — phone number verification and authentication</li>
-      <li><strong>MongoDB Atlas</strong> — secure cloud database storage</li>
-      <li><strong>Google Play Billing</strong> — subscription payment processing</li>
-      <li><strong>Railway / Expo</strong> — hosting and app delivery infrastructure</li>
-    </ul>
-    <p>Between gym owners and members: gym owners can view attendance records, membership status, and activity data of members registered at their gym. Members' data is only accessible to their registered gym's owner.</p>
-    <p>We may disclose information if required by Indian law, court order, or governmental authority.</p>
-  </section>
-
-  <section id="s4">
-    <h2><span class="sec-num">04</span> Data Storage &amp; Security</h2>
-    <p>Your data is stored on MongoDB Atlas servers. We implement the following security measures:</p>
-    <ul>
-      <li>Encrypted HTTPS connections for all data transmission</li>
-      <li>Bcrypt password hashing</li>
-      <li>JWT-based authentication with rotating refresh tokens</li>
-      <li>Account lockout after repeated failed login attempts</li>
-      <li>Secure local storage for sensitive tokens on your device</li>
-      <li>Rate limiting and input sanitization on all API endpoints</li>
-    </ul>
-    <p>While we take security seriously, no system is 100% secure. Please use a strong, unique password for your account.</p>
-  </section>
-
-  <section id="s5">
-    <h2><span class="sec-num">05</span> Phone Number Verification</h2>
-    <p>We use <strong>Firebase Authentication</strong> by Google for phone number OTP verification. Your phone number is used to:</p>
-    <ul>
-      <li>Verify your identity during registration</li>
-      <li>Prevent duplicate free trial abuse</li>
-      <li>Enable account recovery</li>
-    </ul>
-    <p>Phone numbers are processed by Firebase per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. We store your phone number in our database linked to your account.</p>
-  </section>
-
-  <section id="s6">
-    <h2><span class="sec-num">06</span> Payments &amp; Subscriptions</h2>
-    <p>Subscriptions are sold and processed through <strong>Google Play Billing</strong>. Repzy does not collect or store your card, UPI, or bank account details — all payment information is handled by Google Play under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
-    <p>To manage your subscription and access, we store your subscription status, product ID, purchase token, and transaction identifiers returned by Google Play.</p>
-    <p>Subscriptions renew automatically until cancelled. You can manage or cancel a subscription anytime through your Google Play account. Refunds are handled per Google Play's refund policy.</p>
-  </section>
-
-  <section id="s7">
-    <h2><span class="sec-num">07</span> Your Rights</h2>
-    <p>Under applicable Indian data protection laws, you have the right to:</p>
-    <ul>
-      <li><strong>Access</strong> — request a copy of your personal data we hold</li>
-      <li><strong>Correction</strong> — update inaccurate or incomplete information</li>
-      <li><strong>Deletion</strong> — request deletion of your account and associated data</li>
-      <li><strong>Portability</strong> — receive your data in a machine-readable format</li>
-      <li><strong>Withdrawal</strong> — withdraw consent for optional data processing</li>
-    </ul>
-    <p>To exercise these rights, contact us at the email below. We will respond within 30 days.</p>
-    <div class="card">
-      <p><strong>Account Deletion:</strong> You can delete your account from Settings → Danger Zone in the app. Deletion is permanent and removes all your data from our servers within 30 days, except data required for legal or tax compliance.</p>
-    </div>
-  </section>
-
-  <section id="s8">
-    <h2><span class="sec-num">08</span> Children's Privacy</h2>
-    <p>Repzy is not directed at children under the age of 18. We do not knowingly collect personal information from children under 18. If you believe a child under 18 has provided us with personal information, please contact us immediately and we will delete such data.</p>
-  </section>
-
-  <section id="s9">
-    <h2><span class="sec-num">09</span> Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via:</p>
-    <ul>
-      <li>A notification in the Repzy app</li>
-      <li>Email to your registered address</li>
-      <li>Updated "Last Updated" date at the top of this page</li>
-    </ul>
-    <p>Continued use of Repzy after changes constitutes your acceptance of the updated policy.</p>
-  </section>
-
-  <section id="s10">
-    <h2><span class="sec-num">10</span> Contact Us</h2>
-    <p>Questions about this policy? Reach out:</p>
-    <div class="contact-block">
-      <div class="contact-row">
-        <span class="contact-label">App</span>
-        <span class="contact-value">Repzy — Gym Manager</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Email</span>
-        <span class="contact-value"><a href="mailto:support@repzy.in">support@repzy.in</a></span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Developer</span>
-        <span class="contact-value">Ayush Kishore</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Country</span>
-        <span class="contact-value">India</span>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2026 <strong>Repzy</strong>. All rights reserved.</p>
-    <p style="margin-top:8px">This policy is effective as of July 21, 2026.</p>
-  </footer>
-
-</div>
 </body>
 </html>

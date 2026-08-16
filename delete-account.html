@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account and data — Repzy</title>
+<meta name="description" content="How to delete your Repzy account and all data associated with it, in the app or by request. What gets deleted, what is retained, and how long it takes.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Delete your account and data — Repzy">
+<meta property="og:description" content="Delete your Repzy account and the data in it.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="legal.css">
+<style>
+  .form-grid { display: grid; gap: 16px; }
+  .field label {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 7px;
+  }
+  .field input, .field textarea, .field select {
+    width: 100%;
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus {
+    outline: 3px solid var(--orange);
+    outline-offset: 1px;
+    border-color: var(--orange);
+  }
+  .field textarea { min-height: 96px; resize: vertical; }
+  .hint { font-size: 13.5px; color: var(--ink-faint); margin: 7px 0 0; }
+  .single-col { grid-template-columns: 1fr; }
+  @media (min-width: 620px) { .two-col { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="/">
+      <svg class="brand__mark" width="26" height="26" viewBox="0 0 40 40" role="img" aria-label="Repzy">
+        <rect width="40" height="40" rx="11" fill="#F54C00"/>
+        <path d="M22.6 9 15.2 21.2h4.4L17.4 31l7.8-12.6h-4.6z" fill="#fff"/>
+      </svg>
+      <span class="brand__name">Repzy</span>
+    </a>
+    <span class="topbar__spacer"></span>
+    <a class="topbar__link" href="privacy-policy.html">Privacy</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero__in">
+    <p class="eyebrow">Legal</p>
+    <h1>Delete Your Account and <em>Data</em></h1>
+    <p class="hero__sub">Deleting removes your Repzy account and the records stored under it. It is permanent — there is no undo, and we cannot restore a deleted gym. Export anything you need before you start.</p>
+    <span class="stamp"><span class="dot"></span> Last updated <b><span>16 August 2026</span></b></span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <nav class="toc" aria-label="Sections">
+    <p class="toc__title">On this page</p>
+    <ol>
+      <li><a href="#in-app">Delete in the app</a></li>
+      <li><a href="#request">Request by email</a></li>
+      <li><a href="#what">What gets deleted</a></li>
+      <li><a href="#kept">What we must keep</a></li>
+      <li><a href="#subscription">Cancel your subscription</a></li>
+      <li><a href="#member">If you are a member</a></li>
+    </ol>
+  </nav>
+
+  <details class="toc-mobile">
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#in-app">Delete in the app</a></li>
+      <li><a href="#request">Request by email</a></li>
+      <li><a href="#what">What gets deleted</a></li>
+      <li><a href="#kept">What we must keep</a></li>
+      <li><a href="#subscription">Cancel your subscription</a></li>
+      <li><a href="#member">If you are a member</a></li>
+    </ol>
+  </details>
+
+  <article class="doc">
+
+    <div class="callout">
+      <span class="callout__label">Read this first</span>
+      <p>Deleting a gym owner account also deletes every member record, attendance entry, fee receipt, expense and diet log stored under that gym. Your members do not get a copy. Export what you need before you delete.</p>
+    </div>
+
+    <section id="in-app">
+      <h2><span class="num">01</span>Delete in the app — fastest</h2>
+      <ol>
+        <li>Open Repzy and sign in.</li>
+        <li>Go to <strong>Profile → Settings → Delete account</strong>.</li>
+        <li>Read the confirmation screen, then confirm.</li>
+        <li>Enter the one-time code sent to your registered mobile number or email.</li>
+      </ol>
+      <p>The account is disabled immediately. Data is cleared from live systems within 30 days and rolls off encrypted backups within 90 days.</p>
+    </section>
+
+    <section id="request">
+      <h2><span class="num">02</span>Request by email or WhatsApp</h2>
+      <p>Lost access to the app or your login? Send us a request. Fill this in and it will open your email app with the details already written — nothing is sent from this page until you press send in your own mail app.</p>
+      <div class="card">
+        <div class="form-grid two-col">
+          <div class="field">
+            <label for="d-name">Your name</label>
+            <input id="d-name" type="text" autocomplete="name" placeholder="As registered">
+          </div>
+          <div class="field">
+            <label for="d-gym">Gym name</label>
+            <input id="d-gym" type="text" placeholder="Registered gym name">
+          </div>
+          <div class="field">
+            <label for="d-phone">Registered mobile</label>
+            <input id="d-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit number">
+          </div>
+          <div class="field">
+            <label for="d-email">Registered email</label>
+            <input id="d-email" type="email" autocomplete="email" placeholder="you@example.com">
+          </div>
+        </div>
+        <div class="form-grid single-col" style="margin-top:16px;">
+          <div class="field">
+            <label for="d-type">What to delete</label>
+            <select id="d-type">
+              <option value="Entire account and all data">Entire account and all data</option>
+              <option value="A single member record">A single member record</option>
+              <option value="My member login only">My member login only</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="d-notes">Anything else we should know</label>
+            <textarea id="d-notes" placeholder="Optional"></textarea>
+          </div>
+        </div>
+        <p style="margin-top:22px;margin-bottom:0;">
+          <a class="btn" id="d-send" href="mailto:support@repzy.in?subject=Account%20deletion%20request">Open email with details</a>
+        </p>
+        <p class="hint">Prefer WhatsApp? Message <span>+91 73600 99598</span> from your registered number with the same details.</p>
+      </div>
+      <p>We verify that a request comes from the account holder before acting on it — usually with a one-time code to the registered number or email. We do not ask for identity documents for a routine deletion. We acknowledge within 48 hours and complete verified deletions within 30 days.</p>
+    </section>
+
+    <section id="what">
+      <h2><span class="num">03</span>What gets deleted</h2>
+      <ul>
+        <li>Your account, login credentials and any staff logins you created</li>
+        <li>Every member record under your gym: names, contact details, photographs, member IDs, plans and expiry dates</li>
+        <li>Attendance history</li>
+        <li>Fee entries, dues and expense records held in the app</li>
+        <li>Diet and calorie entries logged by you or your members</li>
+        <li>Push notification tokens for your devices</li>
+        <li>Crash reports linked to your account identifier</li>
+      </ul>
+    </section>
+
+    <section id="kept">
+      <h2><span class="num">04</span>What we have to keep, and why</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Retained</th><th>Why</th><th>How long</th></tr></thead>
+          <tbody>
+            <tr><td>Invoices and subscription payment records</td><td>Indian tax and company law require books of account to be preserved</td><td>Up to eight financial years</td></tr>
+            <tr><td>Security and access logs</td><td>Rule 6 of the DPDP Rules, 2025 sets a minimum log retention period</td><td>One year</td></tr>
+            <tr><td>A record that a deletion request was made and completed</td><td>To prove we honoured it if the question is ever raised</td><td>Three years</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Retained records are access-restricted and are not used for any purpose beyond the one stated. Everything else goes.</p>
+    </section>
+
+    <section id="subscription">
+      <h2><span class="num">05</span>Cancel your subscription separately</h2>
+      <p><strong>Deleting your Repzy account does not cancel a Google Play subscription.</strong> Google bills that separately, and it will keep renewing until you cancel it:</p>
+      <ol>
+        <li>Open the <strong>Play Store</strong> app.</li>
+        <li>Tap your profile picture → <strong>Payments and subscriptions</strong> → <strong>Subscriptions</strong>.</li>
+        <li>Select <strong>Repzy</strong> → <strong>Cancel subscription</strong>.</li>
+      </ol>
+      <p>Cancel at least 24 hours before the renewal date. Refund terms are in <a href="terms.html#refunds">section 7 of the Terms</a>.</p>
+    </section>
+
+    <section id="member">
+      <h2><span class="num">06</span>If you are a gym member, not an owner</h2>
+      <p>Your record belongs to your gym, which decides what to keep about you. Ask your gym to delete it — they can do that from inside the app in a few taps.</p>
+      <p>If your gym does not respond in a reasonable time, write to <span>support@repzy.in</span> with your name, your gym's name and your registered mobile number. We will take it up with the gym, and if it stays unanswered we will act on your request ourselves. Your rights are set out in <a href="privacy-policy.html#rights">section 10 of the Privacy Policy</a>.</p>
+
+      <p class="updated-note">Questions about this process: <span>support@repzy.in</span>. Grievance Officer details are in <a href="privacy-policy.html#contact">section 17 of the Privacy Policy</a>.</p>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">
+  <div class="footer__in">
+    <div>
+      <h4>Repzy</h4>
+      <p>Gym management, from your phone.</p>
+      <p><a href="/">repzy.in</a></p>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <p><a href="terms.html">Terms and Conditions</a></p>
+      <p><a href="privacy-policy.html">Privacy Policy</a></p>
+      <p><a href="delete-account.html">Delete your data</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="mailto:support@repzy.in"><span>support@repzy.in</span></a></p>
+      <p><span>+91 73600 99598</span></p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span>2026</span> <span>Repzy</span></span>
+    <span>Made in India</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById('d-send');
+  if (!btn) return;
+  var to = btn.getAttribute('href').split('?')[0].replace('mailto:', '');
+
+  function val(id) {
+    var el = document.getElementById(id);
+    return el && el.value ? el.value.trim() : '—';
+  }
+
+  function build() {
+    var body = [
+      'Deletion request',
+      '',
+      'Name: ' + val('d-name'),
+      'Gym: ' + val('d-gym'),
+      'Registered mobile: ' + val('d-phone'),
+      'Registered email: ' + val('d-email'),
+      'Requested: ' + val('d-type'),
+      'Notes: ' + val('d-notes'),
+      '',
+      'I confirm I am the account holder and I understand this deletion is permanent.'
+    ].join('\n');
+    btn.setAttribute(
+      'href',
+      'mailto:' + to +
+        '?subject=' + encodeURIComponent('Account deletion request') +
+        '&body=' + encodeURIComponent(body)
+    );
+  }
+
+  ['d-name', 'd-gym', 'd-phone', 'd-email', 'd-type', 'd-notes'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', build); el.addEventListener('change', build); }
+  });
+  build();
+})();
+</script>
+
+</body>
+</html>

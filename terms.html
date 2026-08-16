@@ -1,427 +1,375 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Terms of Service — Repzy</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms and Conditions — Repzy</title>
+<meta name="description" content="The agreement between Repzy and the gyms that use it: accounts, plans, billing through Google Play, refunds, data responsibilities, liability and grievance redressal.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Terms and Conditions — Repzy">
+<meta property="og:description" content="The agreement between Repzy and the gyms that use it.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #0a0a0a;
-    --card: #111118;
-    --card2: #1a1a2e;
-    --accent: #cafd00;
-    --accent-dim: rgba(202,253,0,0.12);
-    --text: #e8e8f0;
-    --muted: #666680;
-    --border: rgba(202,253,0,0.15);
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.75;
-    min-height: 100vh;
-  }
-
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(202,253,0,0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(202,253,0,0.03) 1px, transparent 1px);
-    background-size: 48px 48px;
-    pointer-events: none;
-    z-index: 0;
-  }
-
-  .wrap {
-    position: relative;
-    z-index: 1;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 24px 80px;
-  }
-
-  header {
-    padding: 56px 0 48px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 48px;
-  }
-
-  .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 28px;
-    text-decoration: none;
-  }
-
-  .logo-icon {
-    width: 36px;
-    height: 36px;
-    background: var(--accent);
-    border-radius: 8px;
-    display: grid;
-    place-items: center;
-  }
-
-  .logo-icon svg { width: 20px; height: 20px; }
-
-  .logo-name {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: 1.25rem;
-    color: #fff;
-    letter-spacing: -0.02em;
-  }
-
-  h1 {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: clamp(2rem, 5vw, 3rem);
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-    color: #fff;
-    margin-bottom: 16px;
-  }
-
-  h1 span { color: var(--accent); }
-
-  .meta {
-    font-size: 0.85rem;
-    color: var(--muted);
-    letter-spacing: 0.04em;
-  }
-
-  .toc {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 24px 28px;
-    margin-bottom: 48px;
-  }
-
-  .toc-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    color: var(--accent);
-    text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-
-  .toc ol {
-    list-style: none;
-    counter-reset: toc;
-    display: grid;
-    gap: 8px;
-  }
-
-  .toc li {
-    counter-increment: toc;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 0.9rem;
-  }
-
-  .toc li::before {
-    content: counter(toc, decimal-leading-zero);
-    font-family: 'Syne', sans-serif;
-    font-size: 0.7rem;
-    font-weight: 700;
-    color: var(--accent);
-    opacity: 0.6;
-    min-width: 24px;
-  }
-
-  .toc a {
-    color: var(--text);
-    text-decoration: none;
-    opacity: 0.75;
-    transition: opacity 0.2s, color 0.2s;
-  }
-
-  .toc a:hover { opacity: 1; color: var(--accent); }
-
-  section {
-    margin-bottom: 48px;
-    scroll-margin-top: 24px;
-  }
-
-  h2 {
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    font-size: 1.3rem;
-    letter-spacing: -0.02em;
-    color: #fff;
-    margin-bottom: 16px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .sec-num {
-    font-size: 0.7rem;
-    background: var(--accent-dim);
-    color: var(--accent);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 2px 7px;
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-  }
-
-  p { color: rgba(232,232,240,0.8); margin-bottom: 14px; font-size: 0.95rem; }
-
-  ul, ol {
-    padding-left: 0;
-    list-style: none;
-    display: grid;
-    gap: 8px;
-    margin-bottom: 14px;
-  }
-
-  li {
-    font-size: 0.95rem;
-    color: rgba(232,232,240,0.8);
-    padding-left: 20px;
-    position: relative;
-  }
-
-  li::before {
-    content: '›';
-    position: absolute;
-    left: 0;
-    color: var(--accent);
-    font-weight: 700;
-  }
-
-  strong { color: #fff; font-weight: 500; }
-
-  .card {
-    background: var(--card2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 20px 24px;
-    margin: 20px 0;
-  }
-
-  .card p:last-child { margin-bottom: 0; }
-
-  .contact-block {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 28px;
-    display: grid;
-    gap: 12px;
-  }
-
-  .contact-row {
-    display: flex;
-    gap: 12px;
-    font-size: 0.9rem;
-    align-items: baseline;
-  }
-
-  .contact-label {
-    font-family: 'Syne', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    min-width: 80px;
-  }
-
-  .contact-value { color: var(--text); }
-
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  footer {
-    border-top: 1px solid var(--border);
-    padding-top: 32px;
-    text-align: center;
-    font-size: 0.8rem;
-    color: var(--muted);
-  }
-
-  footer strong { color: var(--text); }
-
-  @media (max-width: 600px) {
-    .toc ol { gap: 10px; }
-    .contact-row { flex-direction: column; gap: 2px; }
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="legal.css">
 </head>
 <body>
-<div class="wrap">
 
-  <header>
-    <a class="logo" href="#">
-      <div class="logo-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round">
-          <path d="M6 4v6M18 4v6M3 9h18M3 15h18M6 14v6M18 14v6"/>
-        </svg>
-      </div>
-      <span class="logo-name">Repzy</span>
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="/">
+      <svg class="brand__mark" width="26" height="26" viewBox="0 0 40 40" role="img" aria-label="Repzy">
+        <rect width="40" height="40" rx="11" fill="#F54C00"/>
+        <path d="M22.6 9 15.2 21.2h4.4L17.4 31l7.8-12.6h-4.6z" fill="#fff"/>
+      </svg>
+      <span class="brand__name">Repzy</span>
     </a>
-    <h1>Terms of <span>Service</span></h1>
-    <p class="meta">LAST UPDATED: JULY 21, 2026 &nbsp;·&nbsp; EFFECTIVE DATE: JULY 21, 2026</p>
-  </header>
+    <span class="topbar__spacer"></span>
+    <a class="topbar__link" href="privacy-policy.html">Privacy</a>
+  </div>
+</header>
 
-  <nav class="toc" aria-label="Table of contents">
-    <div class="toc-title">Contents</div>
+<div class="hero">
+  <div class="hero__in">
+    <p class="eyebrow">Legal</p>
+    <h1>Terms and <em>Conditions</em></h1>
+    <p class="hero__sub">These are the conditions on which you use Repzy. It covers what we owe you, what you owe your members, how billing works through Google Play, and what happens when something goes wrong. Read section 8 and section 9 carefully — those are the ones that put obligations on you.</p>
+    <span class="stamp"><span class="dot"></span> Last updated <b><span>16 August 2026</span></b> · Version 2.0</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <nav class="toc" aria-label="Sections">
+    <p class="toc__title">On this page</p>
     <ol>
-      <li><a href="#s1">Acceptance of Terms</a></li>
-      <li><a href="#s2">Eligibility</a></li>
-      <li><a href="#s3">Your Account</a></li>
-      <li><a href="#s4">Subscriptions &amp; Billing</a></li>
-      <li><a href="#s5">Free Trials</a></li>
-      <li><a href="#s6">Acceptable Use</a></li>
-      <li><a href="#s7">Gym Owner &amp; Member Data</a></li>
-      <li><a href="#s8">Intellectual Property</a></li>
-      <li><a href="#s9">Disclaimers</a></li>
-      <li><a href="#s10">Limitation of Liability</a></li>
-      <li><a href="#s11">Termination</a></li>
-      <li><a href="#s12">Governing Law</a></li>
-      <li><a href="#s13">Changes to Terms</a></li>
-      <li><a href="#s14">Contact Us</a></li>
+      <li><a href="#parties">Who this is between</a></li>
+      <li><a href="#acceptance">Acceptance and eligibility</a></li>
+      <li><a href="#service">What Repzy is</a></li>
+      <li><a href="#account">Your account and staff</a></li>
+      <li><a href="#plans">Plans, trial and limits</a></li>
+      <li><a href="#billing">Billing through Google Play</a></li>
+      <li><a href="#refunds">Refunds and cancellation</a></li>
+      <li><a href="#your-data">Your data and member data</a></li>
+      <li><a href="#your-duties">Your duties as a gym</a></li>
+      <li><a href="#acceptable-use">Acceptable use</a></li>
+      <li><a href="#availability">Availability and updates</a></li>
+      <li><a href="#health">Not health or financial advice</a></li>
+      <li><a href="#ip">Intellectual property</a></li>
+      <li><a href="#confidentiality">Confidentiality</a></li>
+      <li><a href="#termination">Suspension and termination</a></li>
+      <li><a href="#disclaimer">Disclaimers</a></li>
+      <li><a href="#liability">Limitation of liability</a></li>
+      <li><a href="#indemnity">Indemnity</a></li>
+      <li><a href="#force-majeure">Force majeure</a></li>
+      <li><a href="#changes">Changes to these Terms</a></li>
+      <li><a href="#law">Governing law</a></li>
+      <li><a href="#grievance">Grievance redressal</a></li>
     </ol>
   </nav>
 
-  <div class="card">
-    <p>These Terms of Service ("Terms") govern your use of the Repzy mobile application and related services (the "Service"), operated by Ayush Kishore ("we", "our", "us"). By downloading, accessing, or using Repzy, you agree to these Terms. If you do not agree, do not use the Service.</p>
+  <details class="toc-mobile">
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#parties">Who this is between</a></li>
+      <li><a href="#acceptance">Acceptance and eligibility</a></li>
+      <li><a href="#service">What Repzy is</a></li>
+      <li><a href="#account">Your account and staff</a></li>
+      <li><a href="#plans">Plans, trial and limits</a></li>
+      <li><a href="#billing">Billing through Google Play</a></li>
+      <li><a href="#refunds">Refunds and cancellation</a></li>
+      <li><a href="#your-data">Your data and member data</a></li>
+      <li><a href="#your-duties">Your duties as a gym</a></li>
+      <li><a href="#acceptable-use">Acceptable use</a></li>
+      <li><a href="#availability">Availability and updates</a></li>
+      <li><a href="#health">Not health or financial advice</a></li>
+      <li><a href="#ip">Intellectual property</a></li>
+      <li><a href="#confidentiality">Confidentiality</a></li>
+      <li><a href="#termination">Suspension and termination</a></li>
+      <li><a href="#disclaimer">Disclaimers</a></li>
+      <li><a href="#liability">Limitation of liability</a></li>
+      <li><a href="#indemnity">Indemnity</a></li>
+      <li><a href="#force-majeure">Force majeure</a></li>
+      <li><a href="#changes">Changes to these Terms</a></li>
+      <li><a href="#law">Governing law</a></li>
+      <li><a href="#grievance">Grievance redressal</a></li>
+    </ol>
+  </details>
+
+  <article class="doc">
+
+    <div class="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>Repzy is software for running a gym. It is not your accountant, your trainer, your doctor or your payment gateway.</li>
+        <li>The member records you enter belong to you. We store them for you and do not use them for anything else.</li>
+        <li>You are responsible for telling your members what you record about them and for having their consent — including a parent's consent for anyone under 18.</li>
+        <li>Paid plans are billed by Google Play and renew automatically until you cancel in the Play Store.</li>
+        <li>Our liability is capped at what you have paid us in the last twelve months. Your rights under Indian consumer law are unaffected.</li>
+      </ul>
+      <p style="margin-top:18px;margin-bottom:0;font-size:14.5px;color:#3d2007;">This summary is for orientation only. The numbered sections below are the operative agreement.</p>
+    </div>
+
+    <section id="parties">
+      <h2><span class="num">01</span>Who this agreement is between</h2>
+      <p>These Terms and Conditions ("Terms") are a binding agreement between <span>Repzy</span>, <span>a sole proprietorship of Ayush Kishore, registered under the Udyam scheme</span> having its place of business at <span>Mahavir Asthan, Chowk Shikarpur, Patna City, Patna, Bihar 800009, India</span> ("Repzy", "we", "us"), and the person or entity that registers for or uses Repzy ("you", "your", "the gym").</p>
+      <p>They govern the Repzy Android application, the website at repzy.in and its subdomains, and any support we provide. The <a href="privacy-policy.html">Privacy Policy</a> forms part of these Terms.</p>
+      <p>These Terms constitute an electronic record under the Information Technology Act, 2000 and the rules made under it, and do not require a physical or digital signature.</p>
+    </section>
+
+    <section id="acceptance">
+      <h2><span class="num">02</span>Acceptance and eligibility</h2>
+      <ul>
+        <li>You accept these Terms by creating an account, or by using Repzy in any way. If you do not accept them, do not use Repzy.</li>
+        <li>You must be at least 18 years old and competent to contract under the Indian Contract Act, 1872. Repzy accounts are not for children.</li>
+        <li>If you accept on behalf of a gym, firm or company, you confirm you are authorised to bind it, and "you" then means that entity.</li>
+        <li>Repzy is offered for use in India. If you use it elsewhere, you are responsible for compliance with your local law.</li>
+      </ul>
+    </section>
+
+    <section id="service">
+      <h2><span class="num">03</span>What Repzy is, and what it is not</h2>
+      <p>Repzy is a gym management tool. It lets you keep member records, track attendance, record fees and dues, note expenses, view a revenue summary, log diet and calorie entries, and send reminders.</p>
+      <p>Repzy is <strong>not</strong>:</p>
+      <ul>
+        <li><strong>a payment system.</strong> Repzy records the fees you have collected. It does not collect, hold, route or refund your members' money, and it is not a payment aggregator or payment system operator under the Payment and Settlement Systems Act, 2007.</li>
+        <li><strong>an accounting or tax filing service.</strong> Figures shown in Repzy are a convenience, not audited books. You remain responsible for your accounts, GST and income tax filings.</li>
+        <li><strong>a medical, nutritional or fitness advisory service.</strong> See section 12.</li>
+        <li><strong>a system of record you should rely on exclusively.</strong> Keep your own backups of anything you cannot afford to lose.</li>
+      </ul>
+      <p>Features change. We add, alter and remove them, and we describe how in section 11.</p>
+    </section>
+
+    <section id="account">
+      <h2><span class="num">04</span>Your account and your staff</h2>
+      <ul>
+        <li>Register with accurate details and keep them current. We rely on your registered mobile number and email for notices, including notices about billing and security.</li>
+        <li>You are responsible for everything done under your account, including by staff you add. Keep credentials confidential; do not share a login between people.</li>
+        <li>Staff accounts you create inherit the permissions you assign. Remove access when a person leaves your gym — we cannot know when that happens.</li>
+        <li>Tell us immediately at <span>support@repzy.in</span> if you suspect unauthorised access.</li>
+        <li>One account is for one gym business. Running unrelated businesses through a single account, or reselling access, is not permitted without our written agreement.</li>
+      </ul>
+    </section>
+
+    <section id="plans">
+      <h2><span class="num">05</span>Plans, free trial and limits</h2>
+      <ul>
+        <li>Repzy offers a free tier and one or more paid plans. What each plan includes, what it costs, and the member limit that applies, are shown in the app and on repzy.in at the time you subscribe. Those displayed figures govern; nothing in these Terms fixes a price or a limit.</li>
+        <li>A free trial, where offered, runs for the period stated at sign-up and requires no payment instrument unless the offer says otherwise. At the end of a trial, the account moves to the free tier unless you subscribe.</li>
+        <li><strong>Member limits.</strong> Each plan permits a maximum number of member records. The count includes members you have deactivated or whose plans have expired, because otherwise the limit could be defeated by deleting and re-adding. The current count and limit are displayed in the members screen.</li>
+        <li>Reaching the limit stops you creating new member records. It does not delete, hide or degrade the records you already have.</li>
+        <li>Introductory or promotional offers apply on the terms published with the offer, for the period stated, and are not a permanent entitlement.</li>
+      </ul>
+    </section>
+
+    <section id="billing">
+      <h2><span class="num">06</span>Billing through Google Play</h2>
+      <ul>
+        <li>Paid subscriptions bought inside the Android app are processed by <strong>Google Play Billing</strong>. Your payment relationship for those purchases is with Google, on Google Play's terms, and we never see your card, UPI or bank credentials.</li>
+        <li>Subscriptions <strong>renew automatically</strong> at the end of each billing period at the then-current price, until cancelled. Google charges the payment method on your Google account.</li>
+        <li>Prices shown are the amount you pay. We are not currently registered for GST. If that changes, tax will be shown separately at the point of purchase and on any invoice we issue.</li>
+        <li>We may change prices. A change to the price of an existing subscription applies only from the next renewal, and only after notice given at least 15 days in advance through the app or email. Google may separately require you to accept the new price. If you do not accept, the subscription ends at the current period's end.</li>
+        <li>If a payment fails or a purchase is reversed, we may downgrade the account to the free tier and restrict paid features until payment is settled.</li>
+        <li>Where we bill you outside Google Play by written arrangement, invoices are payable within <span>7</span> days of issue.</li>
+      </ul>
+    </section>
+
+    <section id="refunds">
+      <h2><span class="num">07</span>Refunds and cancellation</h2>
+      <h3>Cancelling</h3>
+      <ul>
+        <li>Cancel a Play subscription in the Play Store: <em>Payments and subscriptions → Subscriptions → Repzy → Cancel subscription</em>. Cancel at least 24 hours before the renewal date, or that renewal will be charged.</li>
+        <li>Cancellation stops future renewals. It does not shorten the period you have already paid for — paid features stay on until that period ends.</li>
+        <li><strong>Deleting your Repzy account does not cancel a Google Play subscription.</strong> Cancel it separately, or it keeps billing.</li>
+      </ul>
+      <h3>Refunds</h3>
+      <ul>
+        <li>Purchases through Google Play are refunded under <strong>Google Play's refund policy</strong>, and requests within Google's own window are made to Google, not to us.</li>
+        <li>Beyond that window, write to <span>support@repzy.in</span> within 7 days of the charge. We will refund the current period where the service was materially unavailable or a feature you paid for did not work as described and we could not fix it in reasonable time.</li>
+        <li>We do not refund for a change of mind after use, for unused time on a period you chose not to use, or where an account was terminated for breach of section 10.</li>
+        <li>Approved refunds are issued to the original payment method, ordinarily within 7 working days of approval, subject to Google's or the bank's own processing time.</li>
+        <li>Nothing here limits your rights under the Consumer Protection Act, 2019.</li>
+      </ul>
+    </section>
+
+    <section id="your-data">
+      <h2><span class="num">08</span>Your data, and your members' data</h2>
+      <ul>
+        <li><strong>Ownership.</strong> The member records, attendance, fee entries, expenses and other content you put into Repzy remain yours. We claim no ownership of them.</li>
+        <li><strong>Our licence.</strong> You grant us a limited, non-exclusive licence to host, store, transmit, back up and display that content, solely to provide and support the service, and to comply with law. Nothing broader.</li>
+        <li><strong>Roles under the DPDP Act.</strong> For member records, you are the Data Fiduciary and we act as your Data Processor. For your own account data, we are the Data Fiduciary. This is set out in full in <a href="privacy-policy.html#roles">section 2 of the Privacy Policy</a>.</li>
+        <li><strong>Our processor obligations.</strong> We will process member records only on your documented instructions, keep them confidential, apply the security safeguards described in the Privacy Policy, engage only the sub-processors listed there, assist you in responding to your members' rights requests and to a data breach, and delete or return the records on termination.</li>
+        <li><strong>Aggregate statistics.</strong> We may compute anonymous, aggregated usage statistics that cannot identify you, your gym or any member, and use them to improve the product. We do not use member data for advertising, profiling or model training.</li>
+        <li><strong>Export and deletion.</strong> You may request an export of your data at any time while your account is active. Deletion works as described in <a href="privacy-policy.html#delete">section 9 of the Privacy Policy</a> and is irreversible.</li>
+      </ul>
+    </section>
+
+    <section id="your-duties">
+      <h2><span class="num">09</span>Your duties as a gym operator</h2>
+      <p>Because you decide what to record about your members, the law puts these obligations on you, and you accept them here as contractual promises:</p>
+      <ul>
+        <li>you have the authority and the lawful basis to enter every member's personal data into Repzy;</li>
+        <li>you give each member a clear notice of what you record, why, and how they can ask for access, correction or erasure, as section 5 of the DPDP Act requires;</li>
+        <li><strong>for any member below 18 years of age</strong>, you have obtained verifiable consent from a parent or lawful guardian before entering their data, and you can produce evidence of it — section 9 of the DPDP Act read with Rule 10 of the DPDP Rules, 2025. The same applies to a member with a disability who has a lawful guardian;</li>
+        <li>you collect only what you need, keep it accurate, and remove what you no longer need;</li>
+        <li>you handle member photographs, health information and diet entries as sensitive, and restrict staff access to those who need it;</li>
+        <li>you respond to your members' access, correction and erasure requests, and you tell us promptly if you need our help to do so;</li>
+        <li>you do not upload data obtained unlawfully, or data belonging to a business you do not operate.</li>
+      </ul>
+      <div class="callout">
+        <span class="callout__label">Why this matters</span>
+        <p>Penalties under the DPDP Act run to very large sums and attach to the Data Fiduciary — for member records, that is your gym, not Repzy. A one-line consent noted on your enrolment form, and a parent's signature for members under 18, is what stands between you and that exposure.</p>
+      </div>
+    </section>
+
+    <section id="acceptable-use">
+      <h2><span class="num">10</span>Acceptable use</h2>
+      <p>You will not, and will not permit anyone else to:</p>
+      <ul>
+        <li>use Repzy for anything unlawful, or to send messages that are abusive, misleading, obscene or unsolicited in breach of TRAI's commercial communication rules;</li>
+        <li>reverse engineer, decompile, or attempt to derive the source code of the app, except to the extent Indian law expressly permits;</li>
+        <li>probe, scan or test the security of our systems without our written permission, or defeat rate limits, plan limits or access controls;</li>
+        <li>scrape, bulk-extract or resell data from Repzy, or use it to build a competing product;</li>
+        <li>upload malware, or content that infringes someone else's intellectual property;</li>
+        <li>impersonate another gym or person, or misrepresent an affiliation with Repzy;</li>
+        <li>place a load on the service that is disproportionate to normal gym use.</li>
+      </ul>
+    </section>
+
+    <section id="availability">
+      <h2><span class="num">11</span>Availability, updates and changes</h2>
+      <ul>
+        <li>We aim to keep Repzy available at all times, but we do not commit to a specific uptime figure and we offer no service level guarantee unless we have signed one with you separately.</li>
+        <li>We may take the service down for maintenance. Where planned maintenance will interrupt use, we will give notice in advance where reasonably possible.</li>
+        <li>The app updates itself, including through over-the-air updates delivered outside the Play Store. Continued use after an update means you accept it. Older app versions may stop working when server-side changes require a newer client.</li>
+        <li>We may add, change or withdraw features. If we withdraw a feature that is material to a paid plan, we will give at least 30 days' notice and, on request, refund the unused part of the current period.</li>
+        <li>Features marked beta, preview or "coming soon" are provided as-is, may change or disappear, and carry no commitment as to timing or price. A "notify me" registration is an expression of interest, not a purchase and not an offer of a fixed price.</li>
+      </ul>
+    </section>
+
+    <section id="health">
+      <h2><span class="num">12</span>Not health, nutrition or financial advice</h2>
+      <p>Calorie counts, nutrition values, diet entries and any progress figures in Repzy are informational. They come from records you or your members enter and from a general food reference list, and they may be inaccurate or incomplete for a particular food or a particular person.</p>
+      <ul>
+        <li>Nothing in Repzy is medical advice, diagnosis, treatment or a prescribed diet, and it is not a substitute for a qualified doctor, dietitian or trainer.</li>
+        <li>Do not use Repzy to make decisions about a medical condition, pregnancy, injury, medication or an eating disorder. Consult a registered medical practitioner.</li>
+        <li>You are responsible for the fitness and diet guidance you give your members. Repzy is a record-keeping tool, and using it does not make us a party to that guidance.</li>
+        <li>Revenue, dues and expense figures are summaries of what has been entered. They are not certified financial statements.</li>
+      </ul>
+    </section>
+
+    <section id="ip">
+      <h2><span class="num">13</span>Intellectual property</h2>
+      <ul>
+        <li>Repzy, its software, design, the Repzy name and the bolt mark are owned by us or our licensors. These Terms grant you a limited, revocable, non-exclusive, non-transferable licence to use the app for your gym's internal business, and nothing more.</li>
+        <li>You may not use our name, logo or screenshots to suggest endorsement without our written permission.</li>
+        <li>If you send us feedback or a feature suggestion, we may use it without obligation, attribution or payment. You keep any rights you already had in it; we simply are not restricted from acting on the idea.</li>
+        <li>If you believe content in Repzy infringes your rights, write to <span>support@repzy.in</span> with details, and we will investigate and act as the law requires.</li>
+      </ul>
+    </section>
+
+    <section id="confidentiality">
+      <h2><span class="num">14</span>Confidentiality</h2>
+      <p>Each of us may learn things about the other that are not public — your revenue figures and member lists on our side, our unreleased features and pricing on yours. Neither of us will disclose the other's confidential information except to people who need it and are bound to keep it confidential, or where disclosure is required by law. This survives the end of these Terms.</p>
+    </section>
+
+    <section id="termination">
+      <h2><span class="num">15</span>Suspension and termination</h2>
+      <ul>
+        <li><strong>By you:</strong> stop using Repzy at any time, cancel any subscription in the Play Store, and delete your account from the app or via <a href="delete-account.html">repzy.in/delete-account.html</a>.</li>
+        <li><strong>By us, for breach:</strong> we may suspend or terminate an account that breaches section 10, that is used to break the law, that endangers the service or other users, or that has fees outstanding. Where the circumstances allow, we will warn you first and give you a chance to fix it.</li>
+        <li><strong>By us, for convenience:</strong> we may discontinue Repzy or a plan on at least 30 days' written notice, and will refund the unused portion of any period you have paid for.</li>
+        <li><strong>After termination:</strong> you may request an export of your data within 30 days. After that period we delete it in the ordinary course, except for records we must retain by law.</li>
+        <li>Sections 8, 13, 14, 16, 17, 18, 21 and 22 survive termination.</li>
+      </ul>
+    </section>
+
+    <section id="disclaimer">
+      <h2><span class="num">16</span>Disclaimers</h2>
+      <p>To the maximum extent permitted by law, and except as expressly stated in these Terms, Repzy is provided <strong>"as is" and "as available"</strong>. We disclaim implied warranties of merchantability, fitness for a particular purpose and non-infringement.</p>
+      <p>We do not warrant that the service will be uninterrupted or error-free, that defects will be corrected, or that data you enter will always be free of loss or corruption. That is why you should keep your own backups.</p>
+      <p>Nothing in this section excludes liability that cannot be excluded under Indian law, including liability for fraud, wilful misconduct, gross negligence, or death or personal injury caused by negligence.</p>
+    </section>
+
+    <section id="liability">
+      <h2><span class="num">17</span>Limitation of liability</h2>
+      <ul>
+        <li>Neither party is liable for indirect, incidental, special, punitive or consequential loss, or for loss of profit, revenue, goodwill, business opportunity or anticipated savings, however caused.</li>
+        <li>Our total aggregate liability arising out of or in connection with these Terms, whether in contract, tort, statute or otherwise, is limited to the total fees you actually paid us in the twelve months immediately preceding the event giving rise to the claim.</li>
+        <li>Where you use Repzy on the free tier and have paid us nothing, our aggregate liability is limited to <span>₹1,000</span>.</li>
+        <li>We are not liable for loss arising from your own failure to obtain consent from your members, from data you entered incorrectly, from your members' conduct, from your decision to rely on Repzy as your only record, or from an act or omission of Google, a network operator or another third party outside our control.</li>
+        <li>These limits do not apply to the exclusions listed at the end of section 16, and do not affect your statutory rights as a consumer.</li>
+      </ul>
+    </section>
+
+    <section id="indemnity">
+      <h2><span class="num">18</span>Indemnity</h2>
+      <p>You will indemnify us against claims, demands, penalties and reasonable legal costs brought by a third party — including a member, a parent or guardian, or a regulator — arising from your breach of section 9 or section 10, from data you entered into Repzy without a lawful basis, or from your use of Repzy in a way these Terms do not permit. We will tell you promptly about any such claim and will not settle it without your agreement, which you will not unreasonably withhold.</p>
+    </section>
+
+    <section id="force-majeure">
+      <h2><span class="num">19</span>Force majeure</h2>
+      <p>Neither party is liable for a failure caused by something outside its reasonable control — including internet or power failure, failure of a hosting or payment provider, cyber attack, epidemic, natural disaster, war, strike, or an order of a government or court. If such an event continues for more than 30 days, either party may terminate, and we will refund the unused portion of any period you have paid for.</p>
+    </section>
+
+    <section id="changes">
+      <h2><span class="num">20</span>Changes to these Terms</h2>
+      <p>We may amend these Terms. The version and date at the top always reflect the current text. For a change that materially affects your rights or obligations, we will give notice in the app or by email at least 15 days before it takes effect. Continuing to use Repzy after that date means you accept the change; if you do not, stop using the service and cancel your subscription before it renews.</p>
+    </section>
+
+    <section id="law">
+      <h2><span class="num">21</span>Governing law and jurisdiction</h2>
+      <p>These Terms are governed by the laws of India. Subject to the paragraph below, the courts at <span>Patna</span>, <span>Bihar</span> have exclusive jurisdiction.</p>
+      <p>Before going to court, both parties will try in good faith to resolve the dispute through the grievance process in section 22 for at least 30 days. Nothing in this section prevents either party from seeking urgent interim relief, and nothing in it takes away a consumer's right to approach a consumer commission having jurisdiction where they reside.</p>
+    </section>
+
+    <section id="grievance">
+      <h2><span class="num">22</span>Grievance redressal and contact</h2>
+      <p>As required by the Consumer Protection (E-Commerce) Rules, 2020 and the rules under the Information Technology Act, 2000:</p>
+      <div class="card">
+        <p><strong>Grievance Officer</strong></p>
+        <p>Name: <span>Ayush Kishore</span><br>
+        Designation: <span>Proprietor and Grievance Officer</span><br>
+        Email: <span>support@repzy.in</span><br>
+        Phone: <span>+91 73600 99598</span><br>
+        Address: <span>Mahavir Asthan, Chowk Shikarpur, Patna City, Patna, Bihar 800009, India</span></p>
+        <p style="margin-bottom:0;">We acknowledge every grievance within 48 hours and aim to resolve it within 30 days.</p>
+      </div>
+      <p>Legal entity: <strong>Repzy</strong>, a sole proprietorship of Ayush Kishore, registered under the Udyam scheme. Not registered for GST. Place of business: Mahavir Asthan, Chowk Shikarpur, Patna City, Patna, Bihar 800009, India.</p>
+      <p>For anything that is not a grievance, write to <span>support@repzy.in</span>.</p>
+
+      <p class="updated-note">These Terms take effect on <span>16 August 2026</span> and replace all earlier versions. They should be read with the <a href="privacy-policy.html">Privacy Policy</a>. If a court finds any provision unenforceable, the rest continues in force. Our failure to enforce a provision is not a waiver of it. You may not assign these Terms without our consent; we may assign them to a successor of our business.</p>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">
+  <div class="footer__in">
+    <div>
+      <h4>Repzy</h4>
+      <p>Gym management, from your phone.</p>
+      <p><a href="/">repzy.in</a></p>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <p><a href="terms.html">Terms and Conditions</a></p>
+      <p><a href="privacy-policy.html">Privacy Policy</a></p>
+      <p><a href="delete-account.html">Delete your data</a></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="mailto:support@repzy.in"><span>support@repzy.in</span></a></p>
+      <p><span>+91 73600 99598</span></p>
+    </div>
   </div>
+  <div class="footer__bottom">
+    <span>© <span>2026</span> <span>Repzy</span></span>
+    <span>Made in India</span>
+  </div>
+</footer>
 
-  <section id="s1">
-    <h2><span class="sec-num">01</span> Acceptance of Terms</h2>
-    <p>By creating an account or using Repzy, you confirm that you have read, understood, and agree to be bound by these Terms and our Privacy Policy. These Terms form a legally binding agreement between you and us.</p>
-  </section>
-
-  <section id="s2">
-    <h2><span class="sec-num">02</span> Eligibility</h2>
-    <p>You must be at least 18 years old to use Repzy. By using the Service, you represent that you meet this requirement and have the legal capacity to enter into these Terms. Repzy is intended for gym owners, gym staff, and gym members located in India.</p>
-  </section>
-
-  <section id="s3">
-    <h2><span class="sec-num">03</span> Your Account</h2>
-    <ul>
-      <li>You are responsible for maintaining the confidentiality of your login credentials.</li>
-      <li>You are responsible for all activity that occurs under your account.</li>
-      <li>You must provide accurate and complete information during registration.</li>
-      <li>Notify us immediately of any unauthorized use of your account.</li>
-    </ul>
-    <p>We reserve the right to suspend or terminate accounts that violate these Terms or are used fraudulently.</p>
-  </section>
-
-  <section id="s4">
-    <h2><span class="sec-num">04</span> Subscriptions &amp; Billing</h2>
-    <p>Repzy offers paid subscription plans for gym owners and members. All subscriptions are purchased and processed through <strong>Google Play Billing</strong>.</p>
-    <ul>
-      <li><strong>Auto-Renewal:</strong> Subscriptions renew automatically at the end of each billing period unless cancelled at least 24 hours before the renewal date.</li>
-      <li><strong>Cancellation:</strong> You can cancel anytime through your Google Play account (Play Store → Subscriptions). Cancellation stops future renewals; you retain access until the end of the current paid period.</li>
-      <li><strong>Price Changes:</strong> We may change subscription prices. Changes apply to future billing periods and will be communicated in advance where required.</li>
-      <li><strong>Refunds:</strong> Payments are handled by Google Play. Refund requests are subject to Google Play's refund policy. We do not separately process refunds for purchases made through Google Play.</li>
-    </ul>
-    <div class="card">
-      <p>Subscription grants access to premium features only. It does not include any physical goods or in-person gym services. Feature availability may vary by plan.</p>
-    </div>
-  </section>
-
-  <section id="s5">
-    <h2><span class="sec-num">05</span> Free Trials</h2>
-    <p>We may offer a free trial period for certain plans. If you do not cancel before the trial ends, your subscription will convert to a paid plan and you will be charged through Google Play. Trial terms are disclosed at the time of sign-up. We reserve the right to modify or withdraw free trial offers at any time.</p>
-  </section>
-
-  <section id="s6">
-    <h2><span class="sec-num">06</span> Acceptable Use</h2>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Use the Service for any unlawful purpose or in violation of any Indian law.</li>
-      <li>Attempt to reverse-engineer, hack, or gain unauthorized access to the Service.</li>
-      <li>Upload malicious code, spam, or content that infringes others' rights.</li>
-      <li>Impersonate any person or misrepresent your affiliation.</li>
-      <li>Resell, sublicense, or commercially exploit the Service without our written consent.</li>
-      <li>Interfere with or disrupt the integrity or performance of the Service.</li>
-    </ul>
-  </section>
-
-  <section id="s7">
-    <h2><span class="sec-num">07</span> Gym Owner &amp; Member Data</h2>
-    <p>Gym owners using Repzy to manage members are responsible for handling their members' data lawfully and for obtaining any consents required under applicable law. Gym owners can view attendance, membership status, and activity data of members registered at their gym.</p>
-    <p>We act as a service provider that stores and processes this data on behalf of gym owners. We are not responsible for how a gym owner uses member data outside the Service.</p>
-  </section>
-
-  <section id="s8">
-    <h2><span class="sec-num">08</span> Intellectual Property</h2>
-    <p>All rights, title, and interest in the Repzy app — including its name, logo, design, code, and content — are owned by us. You are granted a limited, non-exclusive, non-transferable license to use the Service for its intended purpose. You may not copy, modify, distribute, or create derivative works without our written permission.</p>
-  </section>
-
-  <section id="s9">
-    <h2><span class="sec-num">09</span> Disclaimers</h2>
-    <p>The Service is provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied. We do not warrant that the Service will be uninterrupted, error-free, or secure. Fitness, workout, and diet features are for general informational purposes only and do not constitute medical advice. Consult a qualified professional before starting any fitness or diet program.</p>
-  </section>
-
-  <section id="s10">
-    <h2><span class="sec-num">10</span> Limitation of Liability</h2>
-    <p>To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages, or for any loss of data, revenue, or profits, arising from your use of or inability to use the Service. Our total liability for any claim shall not exceed the amount you paid to us for the Service in the twelve months preceding the claim.</p>
-  </section>
-
-  <section id="s11">
-    <h2><span class="sec-num">11</span> Termination</h2>
-    <p>You may stop using the Service and delete your account at any time from Settings → Danger Zone. We may suspend or terminate your access if you violate these Terms, misuse the Service, or as required by law. Upon termination, your right to use the Service ends immediately. Provisions that by their nature should survive termination will survive.</p>
-  </section>
-
-  <section id="s12">
-    <h2><span class="sec-num">12</span> Governing Law</h2>
-    <p>These Terms are governed by the laws of India. Any disputes arising from these Terms or your use of the Service shall be subject to the exclusive jurisdiction of the courts of Patna, Bihar, India.</p>
-  </section>
-
-  <section id="s13">
-    <h2><span class="sec-num">13</span> Changes to Terms</h2>
-    <p>We may update these Terms from time to time. We will notify you of material changes via an in-app notice, email, or by updating the "Last Updated" date above. Continued use of the Service after changes take effect constitutes your acceptance of the revised Terms.</p>
-  </section>
-
-  <section id="s14">
-    <h2><span class="sec-num">14</span> Contact Us</h2>
-    <p>Questions about these Terms? Reach out:</p>
-    <div class="contact-block">
-      <div class="contact-row">
-        <span class="contact-label">App</span>
-        <span class="contact-value">Repzy — Gym Manager</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Email</span>
-        <span class="contact-value"><a href="mailto:support@repzy.in">support@repzy.in</a></span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Developer</span>
-        <span class="contact-value">Ayush Kishore</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Country</span>
-        <span class="contact-value">India</span>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2026 <strong>Repzy</strong>. All rights reserved.</p>
-    <p style="margin-top:8px">These terms are effective as of July 21, 2026.</p>
-  </footer>
-
-</div>
 </body>
 </html>
